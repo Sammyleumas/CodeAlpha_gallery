@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f1e9" />
+    <meta
+      name="description"
+      content="SL-CodeAlpha — a bold, curated visual image gallery."
+    />
+    <title>SL-CodeAlpha — Image Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="SL-CodeAlpha home">
+          <span class="brand-name"
+            >SL-CODEALPHA<span class="lime-dot">.</span></span
+          >
+          <span class="brand-subtitle">IMAGE GALLERY / EST. 2026</span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a class="nav-link active" href="#gallery">GALLERY</a>
+          <a class="nav-link" href="#about">ABOUT</a>
+          <a class="nav-link" href="#categories">CATEGORIES</a>
+        </nav>
+        <div class="top-actions">
+          <label class="search-box" aria-label="Search images">
+            <span aria-hidden="true">⌕</span>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Search images..."
+              autocomplete="off"
+            />
+          </label>
+          <button
+            class="menu-button"
+            id="menuButton"
+            aria-label="Toggle menu"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero" id="about">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="eyebrow-mark"></span> A COLLECTION OF VISUAL STORIES
+            </p>
+            <h1>
+              Explore the<br />world through<br />images<span class="lime-dot"
+                >.</span
+              >
+            </h1>
+            <p class="hero-description">
+              A curated collection of striking visual moments. Find a new
+              perspective, one image at a time.
+            </p>
+            <a class="primary-button" href="#gallery"
+              >BROWSE GALLERY <span aria-hidden="true">↗</span></a
+            >
+            <div class="hero-footnote">
+              <span>01 — 08</span><span>SCROLL TO EXPLORE ↓</span>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <img
+              src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1500&q=85"
+              alt="Editorial portrait of a woman"
+              fetchpriority="high"
+            />
+            <div class="hero-stamp">
+              VISUAL<br />STORIES.<br />FOREVER<span>.</span>
+            </div>
+            <div class="hero-image-label">
+              <span>FEATURED FRAME</span><strong>THE HUMAN FORM / 001</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="gallery-section" id="gallery">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">THE COLLECTION / 2026</p>
+              <h2>Selected <span>frames.</span></h2>
+            </div>
+            <p class="section-note">
+              A little inspiration for<br />your next big idea.
+            </p>
+          </div>
+
+          <div class="toolbar" id="categories">
+            <div
+              class="filter-list"
+              role="group"
+              aria-label="Filter gallery by category"
+            >
+              <button class="filter-button active" data-filter="all">
+                ALL <span>08</span>
+              </button>
+              <button class="filter-button" data-filter="nature">NATURE</button>
+              <button class="filter-button" data-filter="architecture">
+                ARCHITECTURE
+              </button>
+              <button class="filter-button" data-filter="portraits">
+                PORTRAITS
+              </button>
+              <button class="filter-button" data-filter="abstract">
+                ABSTRACT
+              </button>
+              <button class="filter-button" data-filter="lifestyle">
+                LIFESTYLE
+              </button>
+            </div>
+            <div class="view-label">MASONRY / 01</div>
+          </div>
+
+          <div class="gallery-grid" id="galleryGrid" aria-live="polite">
+            <article
+              class="gallery-card tall"
+              data-category="nature"
+              data-title="Above the Clouds"
+              data-description="A mountain range rising above a sea of clouds."
+              data-location="THE ALPS"
+              data-year="2026"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=85"
+                alt="Snow-covered mountain peaks beneath a blue sky"
+                loading="lazy"
+              />
+              <div class="card-overlay">
+                <span class="card-category">NATURE / 001</span>
+                <h3>Above the Clouds</h3>
+                <button class="view-button" aria-label="View Above the Clouds">
+                  VIEW FRAME ↗
+                </button>
+              </div>
+            </article>
+            <article
+              class="gallery-card"
+              data-category="architecture"
+              data-title="Concrete Geometry"
+              data-description="A study of lines, shapes and modern architecture."
+              data-location="COPENHAGEN"
+              data-year="2026"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1000&q=85"
+                alt="Minimal modern concrete architecture"
+                loading="lazy"
+              />
+              <div class="card-overlay">
+                <span class="card-category">ARCHITECTURE / 002</span>
+                <h3>Concrete Geometry</h3>
+                <button class="view-button" aria-label="View Concrete Geometry">
+                  VIEW FRAME ↗
+                </button>
+              </div>
+            </article>
+            <article
+              class="gallery-card tall"
+              data-category="portraits"
+              data-title="Golden Hour"
+              data-description="A warm, expressive portrait in golden light."
+              data-location="STUDIO 04"
+              data-year="2026"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=1000&q=85"
+                alt="Fashion portrait in warm natural light"
+                loading="lazy"
+              />
+              <div class="card-overlay">
+                <span class="card-category">PORTRAITS / 003</span>
+                <h3>Golden Hour</h3>
+                <button class="view-button" aria-label="View Golden Hour">
+                  VIEW FRAME ↗
+                </button>
+              </div>
+            </article>
+            <article
+              class="gallery-card"
+              data-category="nature"
+              data-title="Last Light"
+              data-description="The last light of the day over a calm ocean."
+              data-location="COASTLINE"
+              data-year="2026"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85"
+                alt="Sunset over a scenic landscape"
+                loading="lazy"
+              />
+              <div class="card-overlay">
+                <span class="card-category">NATURE / 004</span>
+                <h3>Last Light</h3>
+                <button class="view-button" aria-label="View Last Light">
+                  VIEW FRAME ↗
+                </button>
+              </div>
+            </article>
+            <article
+              class="gallery-card tall"
+              data-category="nature"
+              data-title="Into the Green"
+              data-description="A close look at the textures of tropical leaves."
+              data-location="THE TROPICS"
+              data-year="2026"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1000&q=85"
+                alt="Lush green tropical foliage"
+                loading="lazy"
+              />
+              <div class="card-overlay">
+                <span class="card-category">NATURE / 005</span>
+                <h3>Into the Green</h3>
+                <button class="view-button" aria-label="View Into the Green">
+                  VIEW FRAME ↗
+                </button>
+              </div>
+            </article>
+            <article
+              class="gallery-card"
+              data-category="architecture"
+              data-title="Urban Lines"
+              data-description="Graphic lines and shadows in the modern city."
+              data-location="THE CITY"
+              data-year="2026"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1000&q=85"
+                alt="Modern urban building facade"
+                loading="lazy"
+              />
+              <div class="card-overlay">
+                <span class="card-category">ARCHITECTURE / 006</span>
+                <h3>Urban Lines</h3>
+                <button class="view-button" aria-label="View Urban Lines">
+                  VIEW FRAME ↗
+                </button>
+              </div>
+            </article>
+            <article
+              class="gallery-card"
+              data-category="abstract"
+              data-title="Colour Study"
+              data-description="An abstract composition of colour and form."
+              data-location="STUDIO 02"
+              data-year="2026"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=1000&q=85"
+                alt="Vibrant abstract fluid colour composition"
+                loading="lazy"
+              />
+              <div class="card-overlay">
+                <span class="card-category">ABSTRACT / 007</span>
+                <h3>Colour Study</h3>
+                <button class="view-button" aria-label="View Colour Study">
+                  VIEW FRAME ↗
+                </button>
+              </div>
+            </article>
+            <article
+              class="gallery-card"
+              data-category="lifestyle"
+              data-title="Slow Sunday"
+              data-description="A quiet moment from a slower kind of day."
+              data-location="AT HOME"
+              data-year="2026"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1000&q=85"
+                alt="Warm and inviting cafe interior"
+                loading="lazy"
+              />
+              <div class="card-overlay">
+                <span class="card-category">LIFESTYLE / 008</span>
+                <h3>Slow Sunday</h3>
+                <button class="view-button" aria-label="View Slow Sunday">
+                  VIEW FRAME ↗
+                </button>
+              </div>
+            </article>
+          </div>
+          <p class="empty-state" id="emptyState" hidden>
+            No images found. Try another search or category.
+          </p>
+          <div class="gallery-bottom">
+            <span>END OF CURRENT COLLECTION</span
+            ><span>MORE STORIES COMING SOON ↗</span>
+          </div>
+        </section>
+
+        <section class="statement">
+          <div class="statement-number">SL / CA</div>
+          <h2>Beautiful moments.<br /><span>Bold perspectives.</span></h2>
+          <p>
+            Good images make us pause. Great images make us see things
+            differently.
+          </p>
+          <a href="#gallery" class="outline-button">BACK TO THE GALLERY ↑</a>
+          <div class="statement-shape" aria-hidden="true"></div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <a class="footer-brand" href="#">SL-CODEALPHA<span>.</span></a>
+        <p>DESIGNED WITH INTENTION. BUILT WITH HTML, CSS & JS.</p>
+        <span>© 2026 / ALL FRAMES</span>
+      </footer>
+    </div>
+
+    <div
+      class="lightbox"
+      id="lightbox"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Image viewer"
+    >
+      <button
+        class="lightbox-close"
+        id="closeLightbox"
+        aria-label="Close image viewer"
+      >
+        ×
+      </button>
+      <button
+        class="lightbox-arrow prev"
+        id="prevImage"
+        aria-label="Previous image"
+      >
+        ←
+      </button>
+      <div class="lightbox-content">
+        <div class="lightbox-top">
+          <span id="imageCounter">01 / 08</span
+          ><span>SL-CODEALPHA / IMAGE VIEWER</span>
+        </div>
+        <img id="lightboxImage" src="" alt="" />
+        <div class="lightbox-caption">
+          <div>
+            <span class="caption-category" id="lightboxCategory"></span>
+            <h2 id="lightboxTitle"></h2>
+            <p id="lightboxDescription"></p>
+          </div>
+          <div class="caption-meta">
+            <span id="lightboxLocation"></span><span id="lightboxYear"></span>
+          </div>
+        </div>
+      </div>
+      <button
+        class="lightbox-arrow next"
+        id="nextImage"
+        aria-label="Next image"
+      >
+        →
+      </button>
+      <p class="lightbox-hint">
+        USE ← → TO NAVIGATE &nbsp; / &nbsp; ESC TO CLOSE
+      </p>
+    </div>
+  </body>
+</html>
